@@ -1,0 +1,215 @@
+{
+  "effectifs": {
+    "enfants_pauvres_suivis": 26376,
+    "villages": 505,
+    "villages_beneficiaires": 320
+  },
+  "taux": {
+    "beneficiaires": {
+      "avant": 0.87225,
+      "apres": 0.84944
+    },
+    "temoins": {
+      "avant": 0.86749,
+      "apres": 0.8106
+    }
+  },
+  "equilibre": [
+    {
+      "variable": "avant",
+      "beneficiaires": 0.8227,
+      "temoins": 0.81519,
+      "ecart_standardise": 0.01951,
+      "p": 0.40988
+    },
+    {
+      "variable": "age",
+      "beneficiaires": 10.71699,
+      "temoins": 10.74202,
+      "ecart_standardise": -0.00807,
+      "p": 0.51153
+    },
+    {
+      "variable": "garcon",
+      "beneficiaires": 0.51932,
+      "temoins": 0.50505,
+      "ecart_standardise": 0.02854,
+      "p": 0.02208
+    },
+    {
+      "variable": "autochtone",
+      "beneficiaires": 0.32599,
+      "temoins": 0.33221,
+      "ecart_standardise": -0.01324,
+      "p": 0.90615
+    },
+    {
+      "variable": "classe_1997",
+      "beneficiaires": 3.5316,
+      "temoins": 3.54305,
+      "ecart_standardise": -0.00455,
+      "p": 0.8874
+    },
+    {
+      "variable": "distance_college_km",
+      "beneficiaires": 2.45312,
+      "temoins": 2.50766,
+      "ecart_standardise": -0.02348,
+      "p": 0.85099
+    },
+    {
+      "variable": "taille_menage",
+      "beneficiaires": 7.28133,
+      "temoins": 7.30247,
+      "ecart_standardise": -0.00902,
+      "p": 0.8028
+    },
+    {
+      "variable": "etudes_chef_menage",
+      "beneficiaires": 2.66314,
+      "temoins": 2.59035,
+      "ecart_standardise": 0.02906,
+      "p": 0.52418
+    },
+    {
+      "variable": "indice_bien_etre",
+      "beneficiaires": 655.42838,
+      "temoins": 659.5791,
+      "ecart_standardise": -0.03626,
+      "p": 0.54554
+    }
+  ],
+  "methodes": {
+    "avant_apres": {
+      "effet": -0.02282,
+      "erreur_type": 0.00351,
+      "ic_bas": -0.02972,
+      "ic_haut": -0.01592,
+      "p": 0.0,
+      "grappes": 320,
+      "n": 32784
+    },
+    "apres_seul": {
+      "effet": 0.03884,
+      "erreur_type": 0.01021,
+      "ic_bas": 0.01879,
+      "ic_haut": 0.0589,
+      "p": 0.00016,
+      "grappes": 505,
+      "n": 26376
+    },
+    "double_difference": {
+      "effet": 0.03408,
+      "erreur_type": 0.00605,
+      "ic_bas": 0.02219,
+      "ic_haut": 0.04596,
+      "p": 0.0,
+      "grappes": 505,
+      "n": 26376
+    }
+  },
+  "groupes": {
+    "filles": {
+      "effet": 0.03554,
+      "erreur_type": 0.0072,
+      "ic_bas": 0.02139,
+      "ic_haut": 0.04969,
+      "p": 0.0,
+      "grappes": 504,
+      "n": 12767
+    },
+    "garcons": {
+      "effet": 0.03304,
+      "erreur_type": 0.0078,
+      "ic_bas": 0.01772,
+      "ic_haut": 0.04836,
+      "p": 3e-05,
+      "grappes": 505,
+      "n": 13600
+    },
+    "entree_college": {
+      "effet": 0.08197,
+      "erreur_type": 0.0295,
+      "ic_bas": 0.02401,
+      "ic_haut": 0.13993,
+      "p": 0.00567,
+      "grappes": 478,
+      "n": 2794
+    },
+    "entree_college_filles": {
+      "effet": 0.10409,
+      "erreur_type": 0.03594,
+      "ic_bas": 0.03345,
+      "ic_haut": 0.17472,
+      "p": 0.00397,
+      "grappes": 426,
+      "n": 1365
+    },
+    "entree_college_garcons": {
+      "effet": 0.06095,
+      "erreur_type": 0.03258,
+      "ic_bas": -0.00309,
+      "ic_haut": 0.12499,
+      "p": 0.06207,
+      "grappes": 427,
+      "n": 1428
+    }
+  },
+  "taux_entree_college": {
+    "temoins": 0.71201,
+    "beneficiaires": 0.79398
+  },
+  "verifications": {
+    "non_pauvres": {
+      "effet": 0.00186,
+      "erreur_type": 0.01093,
+      "ic_bas": -0.01962,
+      "ic_haut": 0.02334,
+      "p": 0.86491,
+      "grappes": 400,
+      "n": 4562
+    },
+    "permutation": {
+      "effet": 0.03408,
+      "p": 0.0001,
+      "tirages": 10000
+    },
+    "perte_de_suivi": {
+      "suivi_beneficiaires": 0.90809,
+      "suivi_temoins": 0.89951,
+      "bas": 0.02548,
+      "haut": 0.04454
+    },
+    "tous_les_enfants": {
+      "effet": 0.03133,
+      "erreur_type": 0.00649,
+      "ic_bas": 0.01858,
+      "ic_haut": 0.04408,
+      "p": 0.0,
+      "grappes": 505,
+      "n": 58372
+    },
+    "erreur_type_sans_grappes": 0.00402
+  },
+  "plan_enquete": {
+    "ecart_type_changement": 0.31254,
+    "correlation_intra_village": 0.02084,
+    "villages_pour_detecter": {
+      "3 points": {
+        "10 enfants": 405,
+        "20 enfants": 238,
+        "40 enfants": 155
+      },
+      "5 points": {
+        "10 enfants": 146,
+        "20 enfants": 86,
+        "40 enfants": 56
+      },
+      "8 points": {
+        "10 enfants": 57,
+        "20 enfants": 34,
+        "40 enfants": 22
+      }
+    }
+  }
+}
